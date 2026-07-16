@@ -13,6 +13,9 @@ const getBasename = () => {
   }
   if (pathname === '/portfolio/client-dist' || pathname.startsWith('/portfolio/client-dist/')) {
     return '/portfolio/client-dist'
+
+
+    
   }
 
   return '/'
