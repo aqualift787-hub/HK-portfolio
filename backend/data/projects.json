@@ -1,0 +1,90 @@
+[
+    {
+        "_id": "proj_001",
+        "title": "Aqualift Store",
+        "slug": "aqualift-store",
+        "category": "ecommerce",
+        "type": "live",
+        "shortDescription": "Full-stack e-commerce storefront with product catalog and checkout.",
+        "description": "Custom Shopify storefront with Meta Ads integration and conversion optimization.",
+        "thumbnail": "",
+        "techStack": [
+            "Shopify",
+            "Tailwind CSS",
+            "Meta Ads"
+        ],
+        "liveUrl": "https:\/\/www.aqualift.store",
+        "sourceCode": "",
+        "featured": true,
+        "status": "published",
+        "order": 1,
+        "createdAt": "2025-01-01T00:00:00+00:00",
+        "updatedAt": "2025-01-01T00:00:00+00:00"
+    },
+    {
+        "_id": "proj_002",
+        "title": "Deenhub",
+        "slug": "deenhub",
+        "category": "saas",
+        "type": "live",
+        "shortDescription": "Islamic content platform with community-driven CMS.",
+        "description": "Platform featuring articles, resources, and community content management.",
+        "thumbnail": "",
+        "techStack": [
+            "WordPress",
+            "SEO",
+            "Content Strategy"
+        ],
+        "liveUrl": "https:\/\/deenhub.info",
+        "sourceCode": "",
+        "featured": true,
+        "status": "published",
+        "order": 2,
+        "createdAt": "2025-01-01T00:00:00+00:00",
+        "updatedAt": "2025-01-01T00:00:00+00:00"
+    },
+    {
+        "_id": "proj_003",
+        "title": "Sulaiman Enterprises",
+        "slug": "sulaiman-enterprises",
+        "category": "construction",
+        "type": "source",
+        "shortDescription": "Construction and interior design company website.",
+        "description": "Premium construction website with navy\/copper branding, scroll reveals, and lead capture.",
+        "thumbnail": "",
+        "techStack": [
+            "Tailwind CSS",
+            "Vanilla JS",
+            "EmailJS"
+        ],
+        "liveUrl": "",
+        "sourceCode": "",
+        "featured": false,
+        "status": "published",
+        "order": 3,
+        "createdAt": "2025-01-01T00:00:00+00:00",
+        "updatedAt": "2025-01-01T00:00:00+00:00"
+    },
+    {
+        "_id": "proj_004",
+        "title": "LoadEdge Dispatch",
+        "slug": "loadedge-dispatch",
+        "category": "logistics",
+        "type": "case-study",
+        "shortDescription": "Social media growth strategy for a US freight company.",
+        "description": "Built organic pipeline targeting owner-operators and fleet managers.",
+        "thumbnail": "",
+        "techStack": [
+            "LinkedIn",
+            "Facebook Ads",
+            "Analytics"
+        ],
+        "liveUrl": "",
+        "sourceCode": "",
+        "featured": false,
+        "status": "published",
+        "order": 4,
+        "createdAt": "2025-01-01T00:00:00+00:00",
+        "updatedAt": "2025-01-01T00:00:00+00:00"
+    }
+]

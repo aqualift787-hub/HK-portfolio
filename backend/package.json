@@ -1,0 +1,10 @@
+{
+  "name": "portfolio-backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "\"C:\\xampp\\php\\php.exe\" -S localhost:8000 -t .",
+    "start": "\"C:\\xampp\\php\\php.exe\" -S localhost:8000 -t .",
+    "seed": "\"C:\\xampp\\php\\php.exe\" seed.php"
+  }
+}

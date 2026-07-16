@@ -1,0 +1,68 @@
+[
+    {
+        "name": "hammad ali",
+        "email": "hammad@gmail.com",
+        "service": "amazon-ppc",
+        "message": "need help",
+        "status": "new",
+        "ip": "::1",
+        "_id": "6a592ab761a479.68794079",
+        "createdAt": "2026-07-16T21:02:15+02:00",
+        "updatedAt": "2026-07-16T21:02:15+02:00"
+    },
+    {
+        "name": "Deen Hub",
+        "email": "deenhub111@gmail.com",
+        "service": "logistics",
+        "message": "het",
+        "status": "new",
+        "ip": "::1",
+        "_id": "6a5932664fecf6.61760133",
+        "createdAt": "2026-07-16T21:35:02+02:00",
+        "updatedAt": "2026-07-16T21:35:02+02:00"
+    },
+    {
+        "name": "Deen Hub",
+        "email": "deenhub111@gmail.com",
+        "service": "logistics",
+        "message": "het",
+        "status": "new",
+        "ip": "::1",
+        "_id": "6a5932675eb034.03240123",
+        "createdAt": "2026-07-16T21:35:03+02:00",
+        "updatedAt": "2026-07-16T21:35:03+02:00"
+    },
+    {
+        "name": "Deen Hub",
+        "email": "deenhub111@gmail.com",
+        "service": "amazon-ppc",
+        "message": "hey",
+        "status": "new",
+        "ip": "::1",
+        "_id": "6a593283db3732.12168519",
+        "createdAt": "2026-07-16T21:35:31+02:00",
+        "updatedAt": "2026-07-16T21:35:31+02:00"
+    },
+    {
+        "name": "Deen Hub",
+        "email": "deenhub111@gmail.com",
+        "service": "amazon-ppc",
+        "message": "hey",
+        "status": "new",
+        "ip": "::1",
+        "_id": "6a593284a7c6f7.33433431",
+        "createdAt": "2026-07-16T21:35:32+02:00",
+        "updatedAt": "2026-07-16T21:35:32+02:00"
+    },
+    {
+        "name": "Deen Hub",
+        "email": "deenhub111@gmail.com",
+        "service": "amazon-ppc",
+        "message": "hey",
+        "status": "new",
+        "ip": "::1",
+        "_id": "6a5932852c4d10.13299209",
+        "createdAt": "2026-07-16T21:35:33+02:00",
+        "updatedAt": "2026-07-16T21:35:33+02:00"
+    }
+]

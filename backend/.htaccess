@@ -1,0 +1,13 @@
+# Allow uploads folder to serve files
+Options -Indexes
+
+# CORS is handled in PHP config.php for the local Vite/XAMPP stack.
+# Keep .htaccess free of duplicate Access-Control-Allow-Origin headers.
+
+# Protect data folder from direct access
+<FilesMatch "\.json$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+

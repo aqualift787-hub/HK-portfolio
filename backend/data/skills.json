@@ -1,0 +1,139 @@
+[
+  {
+    "_id": "skill_001",
+    "category": "Amazon & E-Commerce",
+    "color": "#6366F1",
+    "order": 1,
+    "items": [
+      {
+        "name": "Amazon PPC",
+        "proficiency": 95,
+        "highlighted": true
+      },
+      {
+        "name": "Keyword Research",
+        "proficiency": 92,
+        "highlighted": true
+      },
+      {
+        "name": "SP/SB/SD Campaigns",
+        "proficiency": 95,
+        "highlighted": false
+      },
+      {
+        "name": "ACoS Optimisation",
+        "proficiency": 90,
+        "highlighted": false
+      },
+      {
+        "name": "Private Label Launch",
+        "proficiency": 88,
+        "highlighted": false
+      },
+      {
+        "name": "Shopify",
+        "proficiency": 78,
+        "highlighted": false
+      }
+    ]
+  },
+  {
+    "_id": "skill_002",
+    "category": "Social & Digital Marketing",
+    "color": "#22D3EE",
+    "order": 2,
+    "items": [
+      {
+        "name": "Meta Ads",
+        "proficiency": 85,
+        "highlighted": true
+      },
+      {
+        "name": "TikTok Ads",
+        "proficiency": 82,
+        "highlighted": false
+      },
+      {
+        "name": "TikTok Shop",
+        "proficiency": 88,
+        "highlighted": false
+      },
+      {
+        "name": "LinkedIn Strategy",
+        "proficiency": 80,
+        "highlighted": false
+      },
+      {
+        "name": "Content Creation",
+        "proficiency": 85,
+        "highlighted": false
+      },
+      {
+        "name": "Lead Generation",
+        "proficiency": 82,
+        "highlighted": false
+      }
+    ]
+  },
+  {
+    "_id": "skill_003",
+    "category": "Tech & Development",
+    "color": "#C084FC",
+    "order": 3,
+    "items": [
+      {
+        "name": "React.js",
+        "proficiency": 78,
+        "highlighted": true
+      },
+      {
+        "name": "Node.js",
+        "proficiency": 75,
+        "highlighted": false
+      },
+      {
+        "name": "MongoDB",
+        "proficiency": 72,
+        "highlighted": false
+      },
+      {
+        "name": "Tailwind CSS",
+        "proficiency": 82,
+        "highlighted": false
+      },
+      {
+        "name": "REST APIs",
+        "proficiency": 74,
+        "highlighted": false
+      }
+    ]
+  },
+  {
+    "_id": "skill_004",
+    "category": "Operations & Management",
+    "color": "#FB923C",
+    "order": 4,
+    "items": [
+      {
+        "name": "Team Leadership",
+        "proficiency": 88,
+        "highlighted": false
+      },
+      {
+        "name": "Process Optimisation",
+        "proficiency": 85,
+        "highlighted": false
+      },
+      {
+        "name": "Quality Control",
+        "proficiency": 84,
+        "highlighted": false
+      },
+      {
+        "name": "Budget Management",
+        "proficiency": 82,
+        "highlighted": false
+      }
+    ]
+  }
+]

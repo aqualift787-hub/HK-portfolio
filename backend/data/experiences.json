@@ -1,0 +1,102 @@
+[
+  {
+    "_id": "exp_001",
+    "company": "LoadEdge Dispatch & Logistics",
+    "role": "Social Media Manager",
+    "type": "freelance",
+    "location": "Remote",
+    "startDate": "2026-01-01",
+    "endDate": null,
+    "current": true,
+    "description": "Managing digital presence for a US freight dispatching company. Building brand awareness across LinkedIn, Facebook and Instagram to connect carriers and shippers.",
+    "tags": [
+      "LinkedIn Growth",
+      "Content Strategy",
+      "Freight Industry"
+    ],
+    "scene": "truck",
+    "order": 1,
+    "createdAt": "2025-01-01T00:00:00+00:00",
+    "updatedAt": "2025-01-01T00:00:00+00:00"
+  },
+  {
+    "_id": "exp_002",
+    "company": "Skillsrator",
+    "role": "Amazon PPC Specialist",
+    "type": "freelance",
+    "location": "Punjab, Pakistan",
+    "startDate": "2025-01-01",
+    "endDate": null,
+    "current": true,
+    "description": "Reduced ACoS 40% in 30 days for a beauty client. Launched a private label to 10K+ first month. Managing 15+ accounts across US and UK with $50K/mo ad budgets.",
+    "tags": [
+      "SP/SB/SD",
+      "Bid Strategy",
+      "ROAS Scaling"
+    ],
+    "scene": "amazon",
+    "order": 2,
+    "createdAt": "2025-01-01T00:00:00+00:00",
+    "updatedAt": "2025-01-01T00:00:00+00:00"
+  },
+  {
+    "_id": "exp_003",
+    "company": "TikTok Shop",
+    "role": "Virtual Assistant",
+    "type": "freelance",
+    "location": "Multan, Pakistan",
+    "startDate": "2022-11-01",
+    "endDate": null,
+    "current": true,
+    "description": "Full-service TikTok Shop VA covering product listings, order management, creator outreach, and ad campaign support.",
+    "tags": [
+      "TikTok Ads",
+      "Shop Management",
+      "Creator Outreach"
+    ],
+    "scene": "tiktok",
+    "order": 3,
+    "createdAt": "2025-01-01T00:00:00+00:00",
+    "updatedAt": "2025-01-01T00:00:00+00:00"
+  },
+  {
+    "_id": "exp_004",
+    "company": "WarpMill Technologies",
+    "role": "SDO",
+    "type": "contract",
+    "location": "Houston, Texas (Remote)",
+    "startDate": "2025-11-01",
+    "endDate": null,
+    "current": true,
+    "description": "Hotel management systems, inbound and outbound services, and e-commerce operations for a US-based tech company.",
+    "tags": [
+      "Hotel Ops",
+      "E-Commerce",
+      "Remote"
+    ],
+    "scene": "warpmill",
+    "order": 4,
+    "createdAt": "2025-01-01T00:00:00+00:00",
+    "updatedAt": "2025-01-01T00:00:00+00:00"
+  },
+  {
+    "_id": "exp_005",
+    "company": "JKSM Pepsi Cola Bottlers Multan",
+    "role": "Production Supervisor",
+    "type": "full-time",
+    "location": "Multan, Pakistan",
+    "startDate": "2019-04-01",
+    "endDate": "2024-05-01",
+    "current": false,
+    "description": "Supervised production branch at one of Pakistan largest beverage bottling operations. Built the operational discipline that now drives every ad account.",
+    "tags": [
+      "Production Ops",
+      "Team Leadership",
+      "Quality Control"
+    ],
+    "scene": "factory",
+    "order": 5,
+    "createdAt": "2025-01-01T00:00:00+00:00",
+    "updatedAt": "2025-01-01T00:00:00+00:00"
+  }
+]

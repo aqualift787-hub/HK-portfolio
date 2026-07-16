@@ -1,0 +1,12 @@
+[
+    {
+        "_id": "user_001",
+        "username": "admin",
+        "email": "admin@hammad.dev",
+        "password": "$2y$10$jvoubMgu9LWQt.uBNbbkMO.\/GtUMQkBFC1mQrwVe0rSX8fV3tcG5i",
+        "role": "super-admin",
+        "lastLogin": null,
+        "createdAt": "2025-01-01T00:00:00+00:00",
+        "updatedAt": "2026-07-16T21:16:37+02:00"
+    }
+]

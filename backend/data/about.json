@@ -1,0 +1,37 @@
+[
+    {
+        "_id": "about_001",
+        "name": "Hammad Ali Khan",
+        "headline": "Entrepreneur & Tech Founder | Amazon PPC & Digital Growth",
+        "bio": "I help Amazon sellers eliminate wasted ad spend and scale profitably.",
+        "location": "Multan, Punjab, Pakistan",
+        "email": "hammadalikhan6455@gmail.com",
+        "linkedin": "https:\/\/www.linkedin.com\/in\/hammad-alikhan-b313692bb",
+        "availability": "available",
+        "resumeUrl": "",
+        "stats": [
+            {
+                "label": "Monthly Ad Budget",
+                "value": "$50K",
+                "suffix": "\/mo"
+            },
+            {
+                "label": "ACoS Reduction",
+                "value": "40%",
+                "suffix": ""
+            },
+            {
+                "label": "PPC Accounts",
+                "value": "15+",
+                "suffix": ""
+            },
+            {
+                "label": "First-Month Sales",
+                "value": "10K+",
+                "suffix": ""
+            }
+        ],
+        "createdAt": "2025-01-01T00:00:00+00:00",
+        "updatedAt": "2026-07-16T18:12:56+02:00"
+    }
+]

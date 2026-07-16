@@ -1,0 +1,14 @@
+<IfModule mod_rewrite.c>
+  DirectoryIndex dist/index.html index.html
+
+  RewriteEngine On
+  RewriteBase /portfolio/client/
+
+  RewriteRule ^assets/(.+)$ dist/assets/$1 [L,QSA]
+  RewriteRule ^(gemini-svg\.svg|resume\.pdf|person\.png)$ dist/$1 [L,QSA]
+  RewriteRule ^index\.html$ - [L]
+
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule . /portfolio/client/dist/index.html [L]
+</IfModule>
