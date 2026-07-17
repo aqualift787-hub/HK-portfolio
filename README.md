@@ -214,3 +214,5 @@ Each experience card renders a live animated background scene:
 ## License
 
 MIT — © 2025 Hammad Ali Khan
+
+# HK-portfolio
