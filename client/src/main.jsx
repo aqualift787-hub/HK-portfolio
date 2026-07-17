@@ -19,6 +19,7 @@ const getBasename = () => {
   return '/'
 }
 
+
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
     <BrowserRouter basename={getBasename()}>
